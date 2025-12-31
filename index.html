@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Rishita 💖 | New Year 2026</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;500&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+    width: 100%;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+    overflow-x: hidden;
+    width: 100%;
+    color: #fff;
+}
+
+/* Floating hearts and sparkles */
+.heart {
+    position: fixed;
+    bottom: -20px;
+    color: rgba(255,255,255,0.6);
+    animation: floatUp linear infinite;
+    z-index: 1;
+    font-size: 2rem;
+}
+
+.sparkle {
+    position: fixed;
+    color: #ffd700;
+    animation: floatUp linear infinite;
+    z-index: 1;
+    font-size: 1.5rem;
+    filter: drop-shadow(0 0 3px #ffd700);
+}
+
+@keyframes floatUp {
+    0% { transform: translateY(0) scale(1); opacity: 1; }
+    100% { transform: translateY(-120vh) scale(1.5); opacity: 0; }
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 3.5rem;
+    background: linear-gradient(135deg, #ff69b4, #ff1493, #ff69b4);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.1));
+    animation: gradientShift 3s ease infinite;
+}
+
+@keyframes gradientShift {
+    0%, 100% { filter: drop-shadow(0 2px 4px rgba(0,0,0,0.1)); }
+    50% { filter: drop-shadow(0 2px 8px rgba(255, 105, 180, 0.4)); }
+}
+
+.hero p {
+    margin-top: 15px;
+    font-size: 1.1rem;
+    opacity: 0.95;
+}
+
+/* Polaroid Gallery */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 40px 20px;
+}
+
+.polaroid {
+    width: 220px;
+    background: #fff;
+    color: #333;
+    padding: 12px;
+    border-radius: 6px;
+    transform: rotate(-3deg);
+    cursor: pointer;
+    transition: 0.4s;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.polaroid img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.polaroid span {
+    display: block;
+    text-align: center;
+    margin-top: 10px;
+    font-family: 'Great Vibes', cursive;
+    font-size: 1.15rem;
+    color: #e91e63;
+}
+
+.polaroid:hover {
+    transform: rotate(0deg) scale(1.1);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+}
+
+/* Heart Button */
+.heart-box {
+    text-align: center;
+    margin: 50px 0;
+}
+
+.heart-btn {
+    font-size: 4rem;
+    cursor: pointer;
+    animation: pulse 1.5s infinite;
+    transition: transform 0.3s;
+}
+
+.heart-btn:active {
+    transform: scale(0.95);
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
+
+/* Secret Message */
+.secret {
+    display: none;
+    max-width: 700px;
+    margin: 40px auto;
+    background: linear-gradient(135deg, rgba(255, 105, 180, 0.3), rgba(219, 112, 147, 0.3));
+    padding: 30px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    font-size: 1.05rem;
+    line-height: 1.8;
+    animation: slideUp 0.6s ease-out;
+    border: 2px solid rgba(255, 192, 203, 0.5);
+    box-shadow: 0 8px 32px rgba(255, 105, 180, 0.2);
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.secret b {
+    color: #ffeb3b;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 30px;
+    font-size: 0.9rem;
+    margin-top: 40px;
+}
+
+/* Love Button */
+.love-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: rgba(255,255,255,0.3);
+    backdrop-filter: blur(10px);
+    padding: 14px 16px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 1.5rem;
+    transition: 0.3s;
+    border: 2px solid rgba(255,255,255,0.5);
+    z-index: 100;
+}
+
+.love-btn:hover {
+    background: rgba(255,255,255,0.5);
+    transform: scale(1.1);
+}
+
+.love-btn.clicked {
+    animation: clickPulse 0.6s ease-out;
+}
+
+@keyframes clickPulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.3); }
+    100% { transform: scale(1); }
+}
+
+/* Floating love text */
+.love-text {
+    position: fixed;
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #ff1493;
+    pointer-events: none;
+    text-shadow: 0 0 10px rgba(255, 20, 147, 0.8);
+    animation: floatAndFade 3s ease-out forwards;
+    z-index: 50;
+}
+
+@keyframes floatAndFade {
+    0% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+    100% {
+        opacity: 0;
+        transform: translateY(-100px) scale(0.8);
+    }
+}
+
+/* Confetti styles */
+.confetti {
+    position: fixed;
+    pointer-events: none;
+    z-index: 49;
+    animation: confettiFall 3s ease-out forwards;
+}
+
+@keyframes confettiFall {
+    0% {
+        opacity: 1;
+        transform: translateY(0) translateX(0) rotate(0deg);
+    }
+    100% {
+        opacity: 0;
+        transform: translateY(300px) translateX(var(--tx)) rotate(360deg);
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero {
+        padding: 40px 15px;
+    }
+    
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+    
+    .hero p {
+        font-size: 0.95rem;
+    }
+    
+    .gallery {
+        gap: 15px;
+        padding: 25px 10px;
+        width: 100%;
+    }
+    
+    .polaroid {
+        width: 48vw;
+        max-width: 180px;
+        padding: 10px;
+    }
+    
+    .polaroid img {
+        height: auto;
+        aspect-ratio: 1 / 1.2;
+    }
+    
+    .polaroid span {
+        font-size: 0.95rem;
+        margin-top: 8px;
+    }
+    
+    .heart-box {
+        margin: 35px 0;
+    }
+    
+    .heart-btn {
+        font-size: 3rem;
+    }
+    
+    .secret {
+        max-width: 90%;
+        padding: 20px;
+        margin: 30px auto;
+        font-size: 0.95rem;
+    }
+    
+    footer {
+        padding: 20px 10px;
+        font-size: 0.8rem;
+    }
+    
+    .love-btn {
+        padding: 12px 14px;
+        font-size: 1.3rem;
+        bottom: 15px;
+        right: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+    
+    .gallery {
+        gap: 10px;
+        padding: 15px 8px;
+    }
+    
+    .polaroid {
+        width: 45vw;
+        max-width: 160px;
+    }
+    
+    .heart-btn {
+        font-size: 2.5rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="love-btn" onclick="showLoveText()">💗</div>
+
+<section class="hero">
+    <h1>Happy New Year 2026, Rishita 💖</h1>
+    <p>Click. Feel. Smile. This is for you ✨</p>
+</section>
+
+<section class="gallery">
+    <div class="polaroid">
+        <img src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/d98e9442-0315-4f1c-acb9-2fe03e47b905" alt="My Favorite Smile">
+        <span>My Favorite Smile</span>
+    </div>
+    <div class="polaroid">
+        <img src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/3012ac20-9a90-4ddc-a4c1-646be5bc9236" alt="Pure Magic">
+        <span>Pure Magic</span>
+    </div>
+    <div class="polaroid">
+        <img src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/db718b0f-2165-40eb-b640-c74fa3bcf8ec" alt="Always You">
+        <span>Always You</span>
+    </div>
+    <div class="polaroid">
+        <img src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/4a43bb2e-e6f8-483c-bfbb-fdac3ec17d50" alt="Forever Moment">
+        <span>Forever Moment</span>
+    </div>
+</section>
+
+<div class="heart-box">
+    <div class="heart-btn" onclick="revealMessage()">❤️</div>
+    <p>Tap the heart, slowly...</p>
+</div>
+
+<div class="secret" id="secretMessage">
+🧿 <b>Rishita</b>, you were the most beautiful and most precious for me this year.<br><br>
+You made me feel loved the way I have never felt before.<br>
+You made me feel loved in every cause.<br><br>
+
+Thank you for coming to my life and making it so special in so simple ways.<br>
+I am the luckiest to step into <b>2026</b> with you.<br>
+I am so happy to be blessed with your presence and having you by my side always.<br><br>
+
+Wishing you the happiest and most loved New Year.<br>
+May we fulfill all our dreams and grow together 🧿
+</div>
+
+<footer>
+Made with endless love ❤️ | New Year 2026
+</footer>
+
+<script>
+function revealMessage() {
+    const message = document.getElementById('secretMessage');
+    if (message.style.display === 'none' || message.style.display === '') {
+        message.style.display = 'block';
+        setTimeout(() => {
+            window.scrollTo({ 
+                top: document.getElementById('secretMessage').offsetTop - 100, 
+                behavior: 'smooth' 
+            });
+        }, 100);
+    } else {
+        message.style.display = 'none';
+    }
+}
+
+function showLoveText() {
+    const btn = document.querySelector('.love-btn');
+    btn.classList.add('clicked');
+    setTimeout(() => btn.classList.remove('clicked'), 600);
+    
+    // Sound effect
+    playClickSound();
+    
+    const loveText = document.createElement("div");
+    loveText.className = "love-text";
+    loveText.textContent = "I love you Rishita 💕";
+    loveText.style.left = Math.random() * 80 + 10 + "%";
+    loveText.style.top = Math.random() * 50 + 20 + "vh";
+    document.body.appendChild(loveText);
+    
+    // Create confetti
+    createConfetti();
+    
+    setTimeout(() => loveText.remove(), 3000);
+}
+
+function playClickSound() {
+    // Create a romantic pop/chime sound using Web Audio API
+    const audioContext = new (window.AudioContext || window.webkitAudioContext)();
+    
+    // First note - higher pitched romantic chime
+    const osc1 = audioContext.createOscillator();
+    const gain1 = audioContext.createGain();
+    osc1.connect(gain1);
+    gain1.connect(audioContext.destination);
+    osc1.frequency.value = 1200;
+    osc1.type = 'sine';
+    gain1.gain.setValueAtTime(0.3, audioContext.currentTime);
+    gain1.gain.exponentialRampToValueAtTime(0.01, audioContext.currentTime + 0.15);
+    osc1.start(audioContext.currentTime);
+    osc1.stop(audioContext.currentTime + 0.15);
+    
+    // Second note - lower pitched for harmony
+    const osc2 = audioContext.createOscillator();
+    const gain2 = audioContext.createGain();
+    osc2.connect(gain2);
+    gain2.connect(audioContext.destination);
+    osc2.frequency.value = 800;
+    osc2.type = 'sine';
+    gain2.gain.setValueAtTime(0.2, audioContext.currentTime + 0.05);
+    gain2.gain.exponentialRampToValueAtTime(0.01, audioContext.currentTime + 0.2);
+    osc2.start(audioContext.currentTime + 0.05);
+    osc2.stop(audioContext.currentTime + 0.2);
+}
+
+function createConfetti() {
+    const confettiPieces = ['🎊', '🎉', '✨', '💖', '⭐'];
+    for (let i = 0; i < 15; i++) {
+        const confetti = document.createElement("div");
+        confetti.className = "confetti";
+        confetti.textContent = confettiPieces[Math.floor(Math.random() * confettiPieces.length)];
+        confetti.style.left = Math.random() * 100 + "vw";
+        confetti.style.top = "50vh";
+        confetti.style.setProperty('--tx', (Math.random() - 0.5) * 200 + 'px');
+        document.body.appendChild(confetti);
+        setTimeout(() => confetti.remove(), 3000);
+    }
+}
+
+/* Floating hearts and sparkles generator */
+setInterval(() => {
+    // Random hearts
+    if (Math.random() > 0.4) {
+        const heart = document.createElement("div");
+        heart.className = "heart";
+        heart.innerHTML = "💖";
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.animationDuration = (5 + Math.random() * 5) + "s";
+        document.body.appendChild(heart);
+        setTimeout(() => heart.remove(), 10000);
+    } else {
+        // Sparkles
+        const sparkle = document.createElement("div");
+        sparkle.className = "sparkle";
+        sparkle.innerHTML = "✨";
+        sparkle.style.left = Math.random() * 100 + "vw";
+        sparkle.style.animationDuration = (5 + Math.random() * 5) + "s";
+        document.body.appendChild(sparkle);
+        setTimeout(() => sparkle.remove(), 10000);
+    }
+}, 800);
+</script>
+
+</body>
+</html>
